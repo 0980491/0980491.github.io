@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camilo Perea Márquez · CV</title>
+<meta name="description" content="Camilo Perea Márquez: mechanical engineering student at Universidad de los Andes. Robotics, mechatronics and additive manufacturing.">
+<style>
+:root {
+  --ink: #1a1f27;
+  --muted: #5b6573;
+  --line: #dfe3e8;
+  --accent: #1d4e89;
+  --bg: #f4f5f7;
+  --card: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e6e9ee; --muted: #9aa4b2; --line: #2c333d; --accent: #7fb0ec; --bg: #0f1216; --card: #171b21; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 "Inter", "Noto Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.page {
+  max-width: 860px; margin: 32px auto; background: var(--card);
+  border: 1px solid var(--line); border-radius: 12px; padding: 44px 52px 40px;
+}
+header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px;
+  border-bottom: 2px solid var(--accent); padding-bottom: 14px; }
+h1 { font-size: 30px; line-height: 1.1; margin: 0; letter-spacing: -0.01em; }
+.tagline { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+.contact { list-style: none; margin: 0; padding: 0; text-align: right; font-size: 14px; line-height: 1.6; }
+.contact li { white-space: nowrap; }
+.actions { margin-top: 10px; display: flex; gap: 8px; justify-content: flex-end; }
+.btn { display: inline-block; border: 1px solid var(--accent); color: var(--accent); border-radius: 8px;
+  padding: 4px 12px; font-size: 13px; font-weight: 600; }
+.btn.primary { background: var(--accent); color: var(--card); }
+.btn:hover { text-decoration: none; opacity: .9; }
+h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .09em; color: var(--accent);
+  margin: 22px 0 8px; }
+p { margin: 0 0 6px; }
+.summary { margin-top: 16px; }
+.entry { margin: 0 0 11px; break-inside: avoid; }
+.entry-head { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+.entry-title { font-weight: 700; }
+.entry-title a { color: inherit; }
+.entry-title a:hover { color: var(--accent); }
+.entry-ctx { color: var(--muted); font-size: 13.5px; font-weight: 400; }
+.entry-ctx::before { content: "· "; }
+.entry-when { color: var(--muted); font-size: 13px; white-space: nowrap; }
+.entry-sub { color: var(--muted); font-size: 13.5px; margin: 0 0 3px; }
+ul.points { margin: 2px 0 0; padding-left: 18px; }
+ul.points li { margin: 1px 0; }
+.skills { display: grid; grid-template-columns: 190px 1fr; gap: 3px 14px; margin: 0; }
+.skills dt { font-weight: 700; }
+.skills dd { margin: 0; }
+.software { margin: 0; }
+footer { margin-top: 18px; color: var(--muted); font-size: 12.5px; }
+.print-only { display: none; }
+
+@media (max-width: 640px) {
+  .page { margin: 0; border: 0; border-radius: 0; padding: 26px 20px; }
+  header { display: block; }
+  .contact { text-align: left; margin-top: 10px; }
+  .actions { justify-content: flex-start; }
+  .entry-head { display: block; }
+  .entry-when { display: block; }
+  .skills { grid-template-columns: 1fr; }
+  .skills dd { margin-bottom: 6px; }
+}
+
+@page { size: A4; margin: 11mm 14mm 10mm; }
+@media print {
+  :root { --ink: #1a1f27; --muted: #555f6d; --line: #d5dae0; --accent: #1d4e89; --bg: #fff; --card: #fff; }
+  body { font-size: 9.3pt; line-height: 1.34; background: #fff; }
+  header { display: grid; grid-template-columns: 1fr auto; align-items: end; }
+  .entry-ctx { font-size: 8.8pt; }
+  .page { margin: 0; max-width: none; border: 0; border-radius: 0; padding: 0; }
+  .actions, .screen-only { display: none !important; }
+  .print-only { display: inline; }
+  h1 { font-size: 21pt; }
+  .tagline { font-size: 10.5pt; }
+  .contact { font-size: 9pt; line-height: 1.5; }
+  h2 { font-size: 9pt; margin: 11pt 0 4pt; }
+  .summary { margin-top: 9pt; }
+  .entry { margin-bottom: 6.5pt; }
+  .entry-when, .entry-sub { font-size: 8.8pt; }
+  .skills { grid-template-columns: 41mm 1fr; gap: 1.5pt 10pt; }
+  footer { display: none; }
+  a { color: inherit; }
+  .contact a, .entry-title a { color: var(--accent); }
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+<header>
+  <div>
+    <h1>Camilo Perea Márquez</h1>
+    <p class="tagline">Mechanical engineering student · Robotics and mechatronics</p>
+  </div>
+  <div>
+    <ul class="contact">
+      <li>Bogotá, Colombia</li>
+      <li><a href="mailto:camiloperea953@gmail.com">camiloperea953@gmail.com</a></li>
+      <li><a href="https://github.com/0980491">github.com/0980491</a></li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="Camilo_Perea_CV.pdf" download>Download PDF</a>
+      <a class="btn" href="https://github.com/0980491">Portfolio</a>
+    </div>
+  </div>
+</header>
+
+<p class="summary">Mechanical engineering student at Universidad de los Andes (graduating 2027) who designs,
+builds and programs machines: exoskeleton control, 3D-printed pneumatic logic for haptics, and
+additive manufacturing for a competition rover. Looking for master's programmes and engineering
+roles in robotics and mechatronics.</p>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title">B.Sc. Mechanical Engineering, Universidad de los Andes</span>
+    <span class="entry-when">2023 – 2027 (expected)</span>
+  </div>
+  <p class="entry-sub">Bogotá, Colombia · ABET-accredited programme · GPA 3.96 / 5.0</p>
+  <ul class="points">
+    <li><strong>Thesis:</strong> <a href="https://github.com/0980491/microfluidic-generator">Haptic reality system based on
+      microfluidics with internal logic</a>. Pneumatic logic printed inside the part drives a matrix of
+      haptic actuators without one external valve per point; a browser tool lays out the logic and
+      generates the plates to print. Advisor: Prof. Jonathan Camargo Leyva.</li>
+    <li><strong>Relevant courses:</strong> Wearable Robotics, Machinery Dynamics, Control Systems,
+      Capstone Design (Proyecto 4), Introduction to Flight, Energy Conversion.</li>
+  </ul>
+</div>
+
+<h2>Engineering projects <span class="print-only" style="text-transform:none;letter-spacing:0;color:#555f6d;font-weight:400">· code, CAD and results at github.com/0980491</span></h2>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-left"><span class="entry-title"><a href="https://github.com/0980491/knee-exoskeleton">Knee exoskeleton for squat assistance</a></span> <span class="entry-ctx">Wearable Robotics · team of 5 · control and firmware lead</span></span>
+    <span class="entry-when">2026</span>
+  </div>
+  <ul class="points">
+    <li>Wrote the ESP32 firmware that drives a MyActuator motor over CAN at 250 Hz: a phase-based squat
+      assist and an admittance "push to move" mode, with a motor-side communication watchdog and
+      current, angle and temperature limits.</li>
+    <li>Built the phone and laptop control interfaces. In the team's MuJoCo digital twin the device cuts
+      the wearer's knee torque by 15 % while rising.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-left"><span class="entry-title"><a href="https://github.com/0980491/rover-additive-manufacturing">R.O.V.E.R. excavation rover, ASME IAM3D challenge</a></span> <span class="entry-ctx">Capstone design · team of 7 · DfAM engineer</span></span>
+    <span class="entry-when">2026</span>
+  </div>
+  <ul class="points">
+    <li>Set the material strategy (PETG, PLA and TPU by function) and kept 90 % of the parts printed;
+      designed, printed and tested the first all-printed rack-and-pinion excavation drive.</li>
+    <li>Drove redesigns from test failures and FEM: a fillet that cut peak stress by 42 %, and a steel
+      shaft extension where printed couplings reached their material limit.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-left"><span class="entry-title"><a href="https://github.com/0980491/robot-arm-dynamics">Robot arm: trajectory planning and dynamics</a></span> <span class="entry-ctx">Machinery Dynamics · team of 3</span></span>
+    <span class="entry-when">2026</span>
+  </div>
+  <ul class="points">
+    <li>A* path planning, closed-chain inverse kinematics and Newton–Euler torques for a pick-and-place
+      task; a spring that cuts the RMS torque of one motor by 37 %.</li>
+    <li>MuJoCo digital twin that tracks the plan within 0.8 mm, and the real arm driven from a gamepad
+      over serial.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-left"><span class="entry-title"><a href="https://github.com/0980491/esp32-rc-car">Wi-Fi RC car with print-in-place steering</a></span> <span class="entry-ctx">Capstone design, complementary track · individual</span></span>
+    <span class="entry-when">2026</span>
+  </div>
+  <ul class="points">
+    <li>Designed a fully printed car whose steering assembly comes off the printer as working joints; an
+      ESP32-C3 hosts its own network and driving page and streams commands over WebSocket at 40 Hz,
+      stopping by itself if the link drops.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-left"><span class="entry-title"><a href="https://github.com/0980491/jellyfish-mechanism">Jellyfish swimming mechanism</a></span> <span class="entry-ctx">Machinery Dynamics · team of 3</span></span>
+    <span class="entry-when">2026</span>
+  </div>
+  <ul class="points">
+    <li>Synthesised a single-motor double-cam mechanism that reproduces a moon jellyfish's stroke
+      (11 % RMS path error); built it with print-in-place joints with break-away supports and a
+      printed bevel-gear box.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title"><a href="https://github.com/0980491/control-systems">Control systems</a></span>
+    <span class="entry-when">2026</span>
+  </div>
+  <ul class="points">
+    <li>PID control of an unstable magnetic-levitation table (3.6 % overshoot, 0.18 s settling), and
+      IMC-tuned height control of a propeller rig, code-generated from Simulink onto an ESP32.</li>
+  </ul>
+</div>
+
+<h2>Software</h2>
+<p class="software"><a href="https://github.com/0980491/motionfetch">motionfetch</a> (Python, PySide6:
+videos to terminal animations) · <a href="https://0980491.github.io/ezmathz/">ezmathz</a> (web mental-math
+trainer) · <a href="https://github.com/0980491/Autodesk_fusion_360_hyprland">Fusion 360 on Linux</a> (Wine) ·
+<a href="https://github.com/0980491/Hyprland_config">my Linux desktop</a> (Hyprland, own Quickshell bar)</p>
+
+<h2>Skills</h2>
+<dl class="skills">
+  <dt>Design and fabrication</dt><dd>Fusion 360, Autodesk Inventor, FreeCAD · FDM printing (PLA, PETG, TPU), DfAM, print-in-place design, Klipper</dd>
+  <dt>Simulation and analysis</dt><dd>MATLAB, Simulink / Simscape, MuJoCo, FEM · Python (NumPy, SciPy, Matplotlib)</dd>
+  <dt>Embedded and control</dt><dd>ESP32, Arduino, PlatformIO, C++ · CAN bus · PID, IMC and admittance control</dd>
+  <dt>Software</dt><dd>Python, Linux, Docker, Git, HTML / JavaScript</dd>
+  <dt>Languages</dt><dd>Spanish (native) · English (C1) · German (basic)</dd>
+</dl>
+
+<footer class="screen-only">Last updated December 2026 · Every project above links to its code, CAD and results.</footer>
+</main>
+</body>
+</html>
